@@ -1,0 +1,20 @@
+{
+  "name": "yizhuo-clean-table",
+  "version": "1.7.0",
+  "private": true,
+  "description": "一桌净食：本地家庭配餐站（今日/明日菜谱、分人份量、采购清单、USDA 热量数据、可选大模型换菜）",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/toda628gaki-creator/yizhuo-clean-table.git"
+  },
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check server.js && node --check lib/store.js && node --check lib/engine.js && node --check lib/foods.js && node --check lib/ai.js && node --check lib/nutrition.js && node --check public/app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
